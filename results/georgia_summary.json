@@ -1,0 +1,84 @@
+{
+  "stations": 20,
+  "lanes": 76,
+  "lane_days": 26932,
+  "expected_lane_days": 27740,
+  "completeness_pct": 97.08723864455659,
+  "lane_days_by_check": {
+    "missing": 0,
+    "stuck": 1,
+    "zero": 14,
+    "spike": 236,
+    "drop": 77,
+    "overcap": 0
+  },
+  "degraded_lane_days": 324,
+  "regional_event_dates": [
+    "2025-01-10",
+    "2025-01-11",
+    "2025-01-21",
+    "2025-01-22"
+  ],
+  "approach_days": 14202,
+  "approach_days_changed_by_repair": 252,
+  "totals": {
+    "volume": {
+      "recorded": 179005100.0,
+      "repaired": 178939334.5,
+      "pct_diff": 0.03675295886383215
+    },
+    "vmt": {
+      "recorded": 89502550.0,
+      "repaired": 89469667.25,
+      "pct_diff": 0.03675295886383215
+    },
+    "delay_vh": {
+      "recorded": 1349844.1801165852,
+      "repaired": 1349401.6043530717,
+      "pct_diff": 0.03279792776930527
+    },
+    "co2_kg": {
+      "recorded": 38800036.30717403,
+      "repaired": 38785899.91447144,
+      "pct_diff": 0.03644724689580429
+    }
+  },
+  "affected_day_pct_diff": {
+    "volume": {
+      "p05": -5.60538897749321,
+      "p95": 11.621230059698641,
+      "min": -19.35453519006398,
+      "max": 41.19312818576553,
+      "over_5pct": 74
+    },
+    "delay_vh": {
+      "p05": -3.9662321012562027,
+      "p95": 8.868515438942952,
+      "min": -12.741118260324376,
+      "max": 22.50316713764962,
+      "over_5pct": 40
+    },
+    "co2_kg": {
+      "p05": -5.469736267016358,
+      "p95": 11.442527205663128,
+      "min": -18.818847497495476,
+      "max": 39.31812470801152,
+      "over_5pct": 74
+    }
+  },
+  "excess_delay_vh_from_bad_timing": 189.04887921310004,
+  "model": {
+    "sat_flow": 1800,
+    "cross_lanes": 2,
+    "cross_flow_ratio": 0.2,
+    "lost_time": 8,
+    "min_green": 10,
+    "min_cycle": 60,
+    "max_cycle": 150,
+    "analysis_h": 1.0,
+    "idle_gal_per_h": 0.25,
+    "kg_co2_per_gal": 8.887,
+    "segment_miles": 0.5,
+    "kg_co2_per_mile": 0.4
+  }
+}

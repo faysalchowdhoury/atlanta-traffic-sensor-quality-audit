@@ -1,0 +1,44 @@
+{
+  "sensor_days": 1108014,
+  "healthy_days": 1035670,
+  "fault_days": 72344,
+  "degraded_share_of_healthy": 0.02007685845877548,
+  "degraded_share_of_fault": 1.0,
+  "share_of_degraded_logged_healthy": 0.22325176889957804,
+  "healthy_degraded_by_check": {
+    "missing": 0,
+    "stuck": 416,
+    "zero": 2683,
+    "spike": 14321,
+    "drop": 4187,
+    "overcap": 751
+  },
+  "detectors_in_file": 119987,
+  "detectors_active": 38212,
+  "days": 29,
+  "excluded_dates": [
+    "2026-10-03",
+    "2026-10-04"
+  ],
+  "confusion": {
+    "Log: healthy": {
+      "Data: clean": 1014877,
+      "Data: degraded": 20793
+    },
+    "Log: fault": {
+      "Data: clean": 0,
+      "Data: degraded": 72344
+    }
+  },
+  "healthy_with_stuck_or_zero": 3098,
+  "fault_days_with_at_most_2_bad_hours": 0.8183677982970253,
+  "detectors_with_any_mismatch": 7322,
+  "detectors_mismatched_20pct_plus": 954,
+  "sensitivity_degraded_share_of_healthy": {
+    "loose": 0.012260662180038044,
+    "default": 0.02007685845877548,
+    "strict": 0.05101528479148763
+  },
+  "healthy_overcap_days": 751,
+  "healthy_overcap_detectors": 107
+}
